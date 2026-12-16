@@ -37,11 +37,11 @@
     }
   },
   "devDependencies": {
-    "eslint": "^10.8.1",
+    "eslint": "^10.17.0",
     "eslint-config-treesitter": "^1.0.2",
-    "globals": "^17.11.0",
+    "globals": "^17.15.0",
     "prebuildify": "^6.0.1",
-    "tree-sitter-cli": "^0.26.12"
+    "tree-sitter-cli": "^0.27.0"
   },
   "scripts": {
     "install": "node-gyp-build",
